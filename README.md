@@ -1,7 +1,7 @@
 # AC-MIL
 Official implementation for LPCD
 
-**[KDD 2026]** Outsmarting the Chameleon: Counterfactual Decoupling for Tactical OOD Shifts in Live Streaming Risk Assessment [[Paper]]([https://arxiv.org/pdf/2602.03520](https://dl.acm.org/doi/pdf/10.1145/3770855.3818084)) [[Code]](https://github.com/bytedance/LPCD) [[Dataset]](https://huggingface.co/datasets/ByteDance/LiveStreamingRiskControl)
+**[KDD 2026]** Outsmarting the Chameleon: Counterfactual Decoupling for Tactical OOD Shifts in Live Streaming Risk Assessment [[Paper]](https://dl.acm.org/doi/pdf/10.1145/3770855.3818084) [[Code]](https://github.com/bytedance/LPCD) [[Dataset]](https://huggingface.co/datasets/ByteDance/LiveStreamingRiskControl)
 
 
 ## Code
